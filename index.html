@@ -1,37 +1,62 @@
+<!DOCTYPE html>
+<html>
 <head>
-    <title>
-       billing.com</title>
-       <h1>Billing System</h1>
-      <center><h2>Welcome User</h2></center>
-       <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <table>
-        <thead>
-            <tr>
-                <th>Customer Name</th>
-                <th>Customer ID</th>
-                <th>Product Name</th>
-                <th>Product ID</th>
-                <th>Quantity</th>
-                <th>Price</th>
-                <th> Total Amount</th>
-            </tr>
-            <tr>
-                <td><input type="text" placeholder="Customer Name"></td>
-                <td><input type="number" placeholder="Customer ID"></td>
-                <td><input type="text" placeholder="Product Name"></td>
-                <td><input type="number" placeholder="Product id"></td>
-                 <td><input type="number" placeholder="Quantity"></td>
-                 <td><input type="number" placeholder="price"></td>
-                 <td><input type="number" placeholder="Total Amount"></td>
+    <title>Billing System</title>
 
-                
-            </tr>
-        </thead>
-        
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Billing System</h1>
+
+    <center>
+        <h2>Welcome User</h2>
+    </center>
+
+    <table border="1">
+
+<thead>
+<tr>
+<th>Customer Name</th>
+<th>Customer ID</th>
+<th>Product Name</th>
+<th>Product ID</th>
+<th>Quantity</th>
+<th>Price</th>
+<th>Total Amount</th>
+</tr>
+ </thead>
+
+<tbody id="billTable">
+  <tr>
+<td><input type="text" id="cname" placeholder="Customer Name"></td>
+
+<td><input type="number" id="cid" placeholder="Customer ID"></td>
+
+<td><input type="text" id="pname" placeholder="Product Name"></td>
+
+<td><input type="text" id="pid" placeholder="Product ID"></td>
+
+<td><input type="number" id="qty" placeholder="Quantity"></td>
+
+<td><input type="number" id="price" placeholder="Price"></td>
+
+<td><input type="number" id="total" placeholder="Total" readonly></td>
+</tr>
+
+        </tbody>
+
     </table>
 
+    <br>
 
+    <button onclick="addItem()">Add Item</button>
+    <h2 id="grandTotal">Grand Total: ₹0</h2>
+
+    <script src="script.js"></script>
+     
+<centre><h2><p>Thank you for shopping with us!  </p></h2></centre>
 
 </body>
+</html>
